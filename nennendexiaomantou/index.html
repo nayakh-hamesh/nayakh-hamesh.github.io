@@ -1,0 +1,750 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>嫰嫰的小馒头_手工小馒头_现蒸早餐小馒头</title>
+<meta name="description" content="嫰嫰的小馒头是社区手工蒸房品牌，每日现蒸原味奶香、南瓜、紫薯等六款小馒头，不加香精色素，提供冷藏冷冻与门店自取。">
+<meta name="keywords" content="嫰嫰的小馒头,手工小馒头,现蒸早餐小馒头,迷你馒头,无添加小馒头,儿童小馒头,速冻小馒头">
+<meta name="theme-color" content="#d6452c">
+<link rel="canonical" href="https://www.nennenxiaomantou.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "嫰嫰的小馒头",
+  "alternateName": "嫰嫰的小馒头 社区手工蒸房",
+  "url": "https://www.nennenxiaomantou.example/",
+  "foundingDate": "2016",
+  "description": "嫰嫰的小馒头坚持每日手工揉面、竹笼现蒸，主打原味奶香、南瓜、紫薯、黑芝麻、菠菜与红豆奶香六款迷你馒头。",
+  "areaServed": "CN",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer service",
+    "availableLanguage": "zh-CN"
+  }
+}
+</script>
+<style>
+:root{
+  --ink:#2b2733;
+  --ink-soft:#5d5768;
+  --brand:#d6452c;
+  --brand-deep:#b0321c;
+  --warm:#f2a441;
+  --accent:#2e7d6f;
+  --bg:#fdf7f4;
+  --card:#ffffff;
+  --line:#ecdfd8;
+  --soft:#fdf1e8;
+  --shadow:0 12px 34px rgba(150,90,60,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  font-size:clamp(.94rem,.35vw + .85rem,1.03rem);
+  line-height:1.78;
+  overflow-x:hidden;
+}
+img,svg{max-width:100%;height:auto;display:block}
+.wrap{width:min(1120px,92vw);margin:0 auto}
+h1,h2,h3{line-height:1.3;margin:0 0 .65em;font-weight:800;letter-spacing:.005em}
+h1{font-size:clamp(2rem,6.2vw,3.5rem)}
+h2{font-size:clamp(1.5rem,3.4vw,2.15rem)}
+h3{font-size:clamp(1.02rem,1.5vw,1.2rem);margin-bottom:.45em}
+p{margin:0 0 1em}
+p:last-child{margin-bottom:0}
+a{color:var(--brand)}
+:focus-visible{outline:3px solid rgba(46,125,111,.55);outline-offset:3px;border-radius:6px}
+
+/* ---------- 头部 ---------- */
+.site-head{
+  position:sticky;top:0;z-index:50;
+  background:rgba(253,247,244,.94);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{
+  position:relative;
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.72rem 0;
+}
+.logo{
+  display:inline-flex;align-items:center;gap:.5rem;
+  font-weight:800;font-size:clamp(1.06rem,2vw,1.3rem);
+  color:var(--brand);text-decoration:none;letter-spacing:.02em;
+  white-space:nowrap;
+}
+.logo-dot{
+  width:22px;height:16px;border-radius:52% 52% 46% 46%/64% 64% 36% 36%;
+  background:radial-gradient(circle at 35% 28%,#fff 0 16%,#fff3e0 52%,#edd7b8 100%);
+  box-shadow:inset 0 -3px 5px rgba(160,120,80,.22),0 3px 8px rgba(180,130,90,.25);
+  flex:none;
+}
+.nav-toggle{
+  width:44px;height:44px;border:1px solid var(--line);border-radius:12px;background:#fff;
+  display:none;flex-direction:column;gap:5px;align-items:center;justify-content:center;
+  cursor:pointer;padding:0;
+}
+.nav-toggle span{display:block;width:18px;height:2px;background:var(--ink);border-radius:2px;transition:transform .25s ease,opacity .25s ease}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.nav-list{list-style:none;display:flex;gap:clamp(.6rem,2vw,1.6rem);margin:0;padding:0}
+.nav-list a{
+  display:inline-block;padding:.35rem .2rem;
+  color:var(--ink-soft);text-decoration:none;font-weight:600;font-size:.95rem;
+  border-bottom:2px solid transparent;transition:color .2s,border-color .2s;
+}
+.nav-list a:hover{color:var(--brand);border-color:#f2c3b4}
+@media (max-width:820px){
+  .nav-toggle{display:flex}
+  .nav-list{
+    position:absolute;right:0;top:calc(100% + 10px);
+    width:min(64vw,240px);flex-direction:column;gap:0;
+    background:#fff;border:1px solid var(--line);border-radius:14px;
+    box-shadow:0 18px 40px rgba(120,80,60,.16);padding:.5rem;
+    display:none;
+  }
+  .nav-list.open{display:flex}
+  .nav-list a{display:block;padding:.7rem .9rem;border-radius:10px;border-bottom:none}
+  .nav-list a:hover{background:var(--soft);border-color:transparent}
+}
+
+/* ---------- 通用区块 ---------- */
+.section{padding:clamp(2.6rem,6vw,5rem) 0}
+.section.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.2em;font-weight:700;
+  color:var(--brand);text-transform:uppercase;margin-bottom:.45rem;
+}
+.sec-intro{max-width:62ch;color:var(--ink-soft)}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.82rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  text-decoration:none;border:1px solid transparent;cursor:pointer;
+  transition:transform .22s ease,background .22s ease,color .22s ease,border-color .22s ease,box-shadow .22s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 22px rgba(214,69,44,.28)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--ink);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px)}
+
+/* ---------- 首屏 ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  padding:clamp(2.2rem,6vw,4.6rem) 0 clamp(2.4rem,6vw,5rem);
+  background:radial-gradient(120% 100% at 82% 6%,#fff1e8 0%,rgba(253,247,244,0) 62%);
+}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(1.6rem,4vw,3.4rem);align-items:center}
+.hero-lead{font-size:clamp(1rem,1.8vw,1.15rem);color:var(--ink-soft);margin-bottom:1.1rem}
+.hero h1 .hl{color:var(--brand)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.hero-facts{display:flex;flex-wrap:wrap;gap:.5rem 1.4rem;margin:1.5rem 0 0;padding:0;list-style:none;font-size:.9rem;color:var(--ink-soft)}
+.hero-facts li{display:flex;align-items:center;gap:.4rem}
+.hero-facts li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--accent);flex:none}
+
+.hero-art{
+  position:relative;border-radius:24px;padding:clamp(1.4rem,3vw,2.2rem);
+  background:linear-gradient(180deg,#fff 0%,#fff4ec 100%);
+  box-shadow:var(--shadow);border:1px solid #f7e6dc;overflow:hidden;
+}
+.steam{position:absolute;left:50%;bottom:58%;transform:translateX(-50%);display:flex;gap:1.4rem;pointer-events:none}
+.steam i{
+  width:9px;height:74px;border-radius:50%;
+  background:linear-gradient(to top,rgba(255,255,255,.9),rgba(255,255,255,0));
+  filter:blur(5px);animation:steam 4.6s ease-in-out infinite;
+}
+.steam i:nth-child(2){animation-delay:1.3s}
+.steam i:nth-child(3){animation-delay:2.6s}
+@keyframes steam{
+  0%{transform:translateY(12px) scaleY(.55);opacity:0}
+  28%{opacity:.9}
+  100%{transform:translateY(-56px) scaleY(1.25);opacity:0}
+}
+.bun-row{position:relative;z-index:2;display:flex;justify-content:center;align-items:flex-end;gap:clamp(.3rem,1.2vw,.7rem)}
+.bun{
+  display:block;width:clamp(52px,8vw,88px);aspect-ratio:1.34/1;
+  border-radius:52% 52% 46% 46%/62% 62% 38% 38%;
+  background:radial-gradient(circle at 36% 26%,#fff 0 18%,var(--b,#fff6e8) 58%,#e9d5b6 100%);
+  box-shadow:inset 0 -7px 11px rgba(160,120,80,.20),0 10px 18px rgba(180,140,100,.18);
+}
+.bun-row .bun:nth-child(2n){transform:translateY(-9px)}
+.rim{
+  height:15px;border-radius:999px;margin-top:-6px;position:relative;z-index:3;
+  background:linear-gradient(180deg,#eccb9e,#cfa571);
+  box-shadow:0 8px 16px rgba(160,120,80,.20);
+}
+.hero-art figcaption{margin-top:1.1rem;text-align:center;font-size:.85rem;color:var(--ink-soft)}
+@media (max-width:768px){
+  .hero-grid{grid-template-columns:minmax(0,1fr)}
+  .hero-art{order:-1}
+}
+@media (prefers-reduced-motion:reduce){
+  .steam i{animation:none}
+  html{scroll-behavior:auto}
+}
+
+/* ---------- 品牌故事 ---------- */
+.story-grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(1.4rem,3vw,2.6rem);align-items:start}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.9rem;list-style:none;padding:0;margin:0}
+.stats li{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem .8rem;text-align:center;transition:transform .25s,box-shadow .25s}
+.stats li:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.stats strong{display:block;font-size:clamp(1.35rem,3vw,1.85rem);color:var(--brand);letter-spacing:.02em;line-height:1.2}
+.stats span{font-size:.82rem;color:var(--ink-soft)}
+@media (max-width:768px){.story-grid{grid-template-columns:minmax(0,1fr)}}
+
+/* ---------- 工序 ---------- */
+.steps{
+  display:grid;grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:clamp(.8rem,2vw,1.3rem);list-style:none;padding:0;margin:0;
+}
+.steps li{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.15rem;transition:transform .28s ease,box-shadow .28s ease,border-color .28s ease;
+}
+.steps li:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#f0c7b9}
+.step-no{
+  display:inline-flex;width:36px;height:36px;border-radius:11px;
+  background:var(--soft);color:var(--brand);align-items:center;justify-content:center;
+  font-weight:800;margin-bottom:.75rem;font-size:.95rem;
+}
+.steps p{color:var(--ink-soft);font-size:.93rem}
+@media (max-width:1024px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:600px){.steps{grid-template-columns:minmax(0,1fr)}}
+
+/* ---------- 口味 ---------- */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.2rem}
+.filter-btn{
+  padding:.52rem 1.1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink-soft);font-weight:600;font-size:.9rem;
+  cursor:pointer;font-family:inherit;transition:background .2s,color .2s,border-color .2s;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand)}
+.filter-btn[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.flavor-note{font-size:.87rem;color:var(--ink-soft);margin-bottom:1.4rem}
+.flavors{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(1rem,2vw,1.5rem)}
+.flavor{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem;display:flex;flex-direction:column;
+  transition:transform .28s ease,box-shadow .28s ease,border-color .28s ease;
+}
+.flavor:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#f0c7b9}
+.flavor.is-hidden{display:none}
+.flavor-art{
+  display:flex;align-items:center;justify-content:center;height:104px;
+  border-radius:13px;background:linear-gradient(180deg,#fffaf6,#fdf1e8);margin-bottom:.9rem;
+}
+.flavor-art .bun{width:clamp(46px,7vw,64px)}
+.flavor h3{margin-bottom:.3em}
+.flavor p{color:var(--ink-soft);font-size:.92rem;flex:1}
+.flavor-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:1rem}
+.tagpill{
+  display:inline-block;padding:.22rem .7rem;border-radius:999px;
+  background:var(--soft);color:var(--brand);font-size:.78rem;font-weight:700;
+}
+.like{
+  display:inline-flex;align-items:center;gap:.32rem;border:1px solid var(--line);
+  background:#fff;border-radius:999px;padding:.3rem .78rem;cursor:pointer;
+  color:var(--ink-soft);font-size:.84rem;font-family:inherit;
+  transition:color .2s,border-color .2s,background .2s;
+}
+.like:hover{border-color:var(--brand);color:var(--brand)}
+.like[aria-pressed="true"]{color:var(--brand);border-color:#f0c7b9;background:#fff4f0}
+.like .heart{font-size:1rem;line-height:1}
+@media (max-width:1024px){.flavors{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:600px){.flavors{grid-template-columns:minmax(0,1fr)}}
+
+/* ---------- 门店与时刻 ---------- */
+.slots{
+  display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;
+  list-style:none;padding:0;margin:0 0 2.2rem;
+}
+.slots li{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--warm);
+  border-radius:12px;padding:.95rem 1rem;
+}
+.slots strong{display:block;font-size:1.12rem;color:var(--brand);letter-spacing:.02em}
+.slots span{font-size:.86rem;color:var(--ink-soft)}
+.shops{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.2rem}
+.shop{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;transition:transform .28s,box-shadow .28s;
+}
+.shop:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.shop h3{font-size:1.02rem}
+.shop dl{margin:0;font-size:.9rem;color:var(--ink-soft)}
+.shop dt{font-weight:700;color:var(--ink);font-size:.84rem;margin-top:.55rem}
+.shop dd{margin:0}
+@media (max-width:900px){.slots{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:768px){.shops{grid-template-columns:minmax(0,1fr)}}
+
+/* ---------- FAQ ---------- */
+.faq{display:grid;gap:.75rem;max-width:900px}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:13px;
+  padding:.15rem 1.1rem;transition:border-color .25s;
+}
+.faq details[open]{border-color:#f0c7b9}
+.faq summary{
+  cursor:pointer;list-style:none;padding:.95rem 0;font-weight:700;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand);font-weight:800;flex:none;transition:transform .2s}
+.faq details[open] summary::after{content:"－"}
+.faq details p{color:var(--ink-soft);font-size:.93rem;padding-bottom:.95rem}
+
+/* ---------- 底部 ---------- */
+.site-foot{background:#2b2733;color:#e6e0ea;padding:clamp(2.2rem,4vw,3.2rem) 0 1.6rem}
+.foot-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:1.6rem}
+.site-foot h2{font-size:1.1rem;color:#fff;margin-bottom:.7rem}
+.site-foot p{color:#b9b2bf;font-size:.9rem}
+.site-foot ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.9rem}
+.site-foot a{color:#f2b09b;text-decoration:none}
+.site-foot a:hover{text-decoration:underline;color:#fff}
+.foot-bottom{
+  margin-top:1.8rem;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.14);
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;
+  font-size:.82rem;color:#9d95a7;
+}
+.copy-btn{
+  border:1px solid rgba(255,255,255,.28);background:transparent;color:#e8e2ea;
+  border-radius:999px;padding:.45rem 1.05rem;font-size:.82rem;cursor:pointer;font-family:inherit;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.copy-btn:hover{background:#fff;color:#2b2733;border-color:#fff}
+@media (max-width:768px){.foot-grid{grid-template-columns:minmax(0,1fr)}}
+
+/* ---------- 悬浮元素 ---------- */
+.to-top{
+  position:fixed;right:4vw;bottom:5vh;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.05rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(214,69,44,.36);z-index:60;
+  opacity:0;visibility:hidden;transform:translateY(10px);
+  transition:opacity .28s,visibility .28s,transform .28s,background .2s;
+}
+.to-top:hover{background:var(--brand-deep)}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.toast{
+  position:fixed;left:50%;bottom:9vh;transform:translate(-50%,18px);
+  background:#2b2733;color:#fff;padding:.7rem 1.35rem;border-radius:999px;
+  font-size:.88rem;z-index:70;box-shadow:0 12px 30px rgba(0,0,0,.24);
+  opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s,transform .3s;
+  max-width:86vw;text-align:center;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body id="top">
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="logo" href="#top">
+      <span class="logo-dot" aria-hidden="true"></span>
+      嫰嫰的小馒头
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList" aria-label="打开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" aria-label="主导航">
+      <ul class="nav-list" id="navList">
+        <li><a href="#story">品牌故事</a></li>
+        <li><a href="#handmade">手作工序</a></li>
+        <li><a href="#flavors">今日口味</a></li>
+        <li><a href="#store">蒸笼时刻</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">社区手工蒸房</p>
+        <h1 id="heroTitle">嫩嫩的小馒头</h1>
+        <p class="hero-lead">每天清晨五点半第一笼出炉。只用面粉、牛奶、酵母和一点点耐心，蒸出一口一个、软而不塌的小馒头。</p>
+        <p>嫰嫰的小馒头不加泡打粉、不加香精色素。刚出笼时热气扑面，掰开是细密的蜂窝状气孔；放凉之后轻轻一按，仍然能慢慢回弹——这也是我们判断一笼小馒头是否合格的标准。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#flavors">查看今日口味</a>
+          <a class="btn btn-ghost" href="#handmade">了解手作工序</a>
+        </div>
+        <ul class="hero-facts">
+          <li>单只约 18 克</li>
+          <li>每笼不超过 48 只</li>
+          <li>配料表四行字</li>
+        </ul>
+      </div>
+      <figure class="hero-art">
+        <div class="steam" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="bun-row">
+          <span class="bun" style="--b:#fff6e8"></span>
+          <span class="bun" style="--b:#ffe6bd"></span>
+          <span class="bun" style="--b:#efd8f0"></span>
+          <span class="bun" style="--b:#e2e0d6"></span>
+          <span class="bun" style="--b:#dcf0d8"></span>
+        </div>
+        <div class="rim" aria-hidden="true"></div>
+        <figcaption>每日清晨现蒸的小馒头，出锅即上架，凉透依旧回弹</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section alt" id="story" aria-labelledby="storyTitle">
+    <div class="wrap">
+      <p class="eyebrow">品牌故事</p>
+      <h2 id="storyTitle">从一间十二平米的蒸房说起</h2>
+      <div class="story-grid">
+        <div>
+          <p>2016 年春天，两位做了二十多年面点的师傅在老街租下一间十二平米的铺面，支起第一口竹笼。他们只想做一种比普通馒头更小、更软、更适合一口吃掉的小馒头。面团要揉到光滑不粘手，醒发要看当天的天气，蒸汽要足但不能扑脸——这些细节被写进了嫰嫰的小馒头 的第一本配方手记，至今仍然贴在蒸房墙上。</p>
+          <p>如今，嫰嫰的小馒头 依然坚持小批量现蒸：每笼不超过 48 只，蒸好不隔夜。我们用蛋白质约 11% 的中筋面粉、全脂牛奶和天然酵母，配料表只有四行字。为了让忙碌的家庭也能按时吃上，我们保留了冷藏与冷冻两种包装，回家蒸三分钟，口感和刚出笼几乎没有差别。</p>
+        </div>
+        <ul class="stats">
+          <li><strong>86</strong><span>社区蒸房与合作点位</span></li>
+          <li><strong>12</strong><span>每日现蒸笼次</span></li>
+          <li><strong>18g</strong><span>单只小馒头重量</span></li>
+          <li><strong>73%</strong><span>老客自然复购率</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="handmade" aria-labelledby="handmadeTitle">
+    <div class="wrap">
+      <p class="eyebrow">手作工序</p>
+      <h2 id="handmadeTitle">四道工序，一笼软糯</h2>
+      <p class="sec-intro">四道工序，缺一道都不算嫰嫰的小馒头。没有捷径，也没有加速剂，只有时间和手感。</p>
+      <ol class="steps">
+        <li>
+          <span class="step-no">01</span>
+          <h3>选粉过筛</h3>
+          <p>每批次面粉过筛两次，只取细粉。蛋白质控制在 11% 左右——太低没嚼劲，太高容易发硬。牛奶提前冷藏，让面团在揉制时保持低温。</p>
+        </li>
+        <li>
+          <span class="step-no">02</span>
+          <h3>手工揉面</h3>
+          <p>全手工揉压约 18 分钟，直到面团表面光滑能透光。揉好的面团中心温度不超过 26℃，这是后面醒发稳定的关键。</p>
+        </li>
+        <li>
+          <span class="step-no">03</span>
+          <h3>自然醒发</h3>
+          <p>温度 28℃、湿度 75%，静置 50 分钟。面团体积涨到两倍、手指轻按缓慢回弹，才算醒发到位，绝不靠泡打粉抢时间。</p>
+        </li>
+        <li>
+          <span class="step-no">04</span>
+          <h3>竹笼汽蒸</h3>
+          <p>竹笼大火汽蒸 9 分钟，中途不揭盖。出笼立刻摊晾让表皮定型，所以嫰嫰的小馒头 放凉了也不塌陷、不发黏。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section alt" id="flavors" aria-labelledby="flavorsTitle">
+    <div class="wrap">
+      <p class="eyebrow">今日口味</p>
+      <h2 id="flavorsTitle">六款常驻小馒头，按季节轮换</h2>
+      <p class="sec-intro">点击下方标签筛选口味，也可以给喜欢的那一款点个赞。点赞数每周更新一次。</p>
+      <div class="filters" role="group" aria-label="口味筛选">
+        <button class="filter-btn" data-filter="all" aria-pressed="true">全部</button>
+        <button class="filter-btn" data-filter="classic" aria-pressed="false">经典原味</button>
+        <button class="filter-btn" data-filter="grain" aria-pressed="false">杂粮谷物</button>
+        <button class="filter-btn" data-filter="kids" aria-pressed="false">亲子款</button>
+      </div>
+      <p class="flavor-note" id="flavorCount" aria-live="polite">当前显示 6 款口味</p>
+
+      <div class="flavors" id="flavorGrid">
+        <article class="flavor" data-tags="classic">
+          <div class="flavor-art"><span class="bun" style="--b:#fff6e8"></span></div>
+          <h3>原味奶香小馒头</h3>
+          <p>只用全脂牛奶和面，没有一滴水。奶香来自发酵后的自然回甜，不加糖精。掰开能看到均匀细密的蜂窝，是早餐桌最稳妥的那一款。</p>
+          <div class="flavor-foot">
+            <span class="tagpill">原味</span>
+            <button class="like" data-count="1268" aria-pressed="false" aria-label="为原味奶香小馒头点赞">
+              <span class="heart" aria-hidden="true">♡</span><span class="num">1268</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="flavor" data-tags="grain">
+          <div class="flavor-art"><span class="bun" style="--b:#ffe6bd"></span></div>
+          <h3>南瓜小馒头</h3>
+          <p>贝贝南瓜整只蒸熟压泥，与面粉按 1:4 拌和。橙黄色是南瓜本身的颜色，不是色素。口感偏润，适合搭配一碗清粥。</p>
+          <div class="flavor-foot">
+            <span class="tagpill">杂粮</span>
+            <button class="like" data-count="934" aria-pressed="false" aria-label="为南瓜小馒头点赞">
+              <span class="heart" aria-hidden="true">♡</span><span class="num">934</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="flavor" data-tags="grain">
+          <div class="flavor-art"><span class="bun" style="--b:#efd8f0"></span></div>
+          <h3>紫薯小馒头</h3>
+          <p>紫薯泥过细筛后再入面团，纤维很少，入口细滑。甜度全部来自紫薯自己，回口清甜不腻，冷吃也不会发干。</p>
+          <div class="flavor-foot">
+            <span class="tagpill">杂粮</span>
+            <button class="like" data-count="1105" aria-pressed="false" aria-label="为紫薯小馒头点赞">
+              <span class="heart" aria-hidden="true">♡</span><span class="num">1105</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="flavor" data-tags="grain">
+          <div class="flavor-art"><span class="bun" style="--b:#e2e0d6"></span></div>
+          <h3>黑芝麻小馒头</h3>
+          <p>现磨熟芝麻粉当天用完，香气冲但不发苦。黑色的细微颗粒分布均匀，配一杯豆浆就是完整的早晨。</p>
+          <div class="flavor-foot">
+            <span class="tagpill">杂粮</span>
+            <button class="like" data-count="768" aria-pressed="false" aria-label="为黑芝麻小馒头点赞">
+              <span class="heart" aria-hidden="true">♡</span><span class="num">768</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="flavor" data-tags="kids">
+          <div class="flavor-art"><span class="bun" style="--b:#dcf0d8"></span></div>
+          <h3>菠菜小馒头</h3>
+          <p>菠菜焯水后打成汁和面，浅绿是蔬菜本色。面团切成更小的丁，一口一个，适合一岁半以上已经能吃固体食物的孩子。</p>
+          <div class="flavor-foot">
+            <span class="tagpill">亲子</span>
+            <button class="like" data-count="642" aria-pressed="false" aria-label="为菠菜小馒头点赞">
+              <span class="heart" aria-hidden="true">♡</span><span class="num">642</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="flavor" data-tags="kids classic">
+          <div class="flavor-art"><span class="bun" style="--b:#fdf0e2"></span></div>
+          <h3>红豆奶香小馒头</h3>
+          <p>奶香面团里裹一小勺蜜红豆，红豆是自己煮的，颗粒分明不夹生。甜度克制，孩子吃完不会觉得齁。</p>
+          <div class="flavor-foot">
+            <span class="tagpill">亲子</span>
+            <button class="like" data-count="871" aria-pressed="false" aria-label="为红豆奶香小馒头点赞">
+              <span class="heart" aria-hidden="true">♡</span><span class="num">871</span>
+            </button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="store" aria-labelledby="storeTitle">
+    <div class="wrap">
+      <p class="eyebrow">蒸笼时刻</p>
+      <h2 id="storeTitle">今天的四笼，什么时候出锅</h2>
+      <p class="sec-intro">嫰嫰的小馒头目前有五间社区蒸房，都开在菜市场或小区入口附近，方便上班路上一笼带走。以下是常规蒸制时间，门店当日会随天气微调。</p>
+      <ol class="slots">
+        <li><strong>06:30</strong><span>第一笼 · 原味奶香</span></li>
+        <li><strong>09:00</strong><span>第二笼 · 杂粮谷物</span></li>
+        <li><strong>15:30</strong><span>下午笼 · 亲子款</span></li>
+        <li><strong>18:00</strong><span>晚间笼 · 六款混装</span></li>
+      </ol>
+      <div class="shops">
+        <article class="shop">
+          <h3>老街蒸房</h3>
+          <dl>
+            <dt>位置</dt><dd>老街菜场东门旁，近三号摊位</dd>
+            <dt>营业时间</dt><dd>06:00 — 19:30</dd>
+            <dt>当日供应</dt><dd>原味奶香、紫薯、菠菜</dd>
+          </dl>
+        </article>
+        <article class="shop">
+          <h3>文汇路蒸房</h3>
+          <dl>
+            <dt>位置</dt><dd>文汇路社区服务中心对面</dd>
+            <dt>营业时间</dt><dd>06:20 — 19:00</dd>
+            <dt>当日供应</dt><dd>南瓜、黑芝麻、红豆奶香</dd>
+          </dl>
+        </article>
+        <article class="shop">
+          <h3>湖畔蒸房</h3>
+          <dl>
+            <dt>位置</dt><dd>湖畔花园南门便民点</dd>
+            <dt>营业时间</dt><dd>06:40 — 20:00</dd>
+            <dt>当日供应</dt><dd>六款全供，可冷冻装袋</dd>
+          </dl>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <p class="eyebrow">常见问题</p>
+      <h2 id="faqTitle">关于小馒头，大家常问的几件事</h2>
+      <div class="faq">
+        <details>
+          <summary>嫰嫰的小馒头能放多久？</summary>
+          <p>冷藏 3 天，冷冻 30 天。冷冻时建议按一顿的量分袋，避免反复解冻影响口感。包装袋上都有手写的蒸制日期。</p>
+        </details>
+        <details>
+          <summary>怎样加热最接近刚出笼的味道？</summary>
+          <p>水开后上竹笼蒸 3 分钟即可；用微波炉请加盖并加一小勺水，中火 40 秒，不要超过一分钟，否则表皮会发硬。</p>
+        </details>
+        <details>
+          <summary>小朋友可以吃吗？</summary>
+          <p>亲子款的菠菜小馒头和红豆奶香小馒头，适合一岁半以上、已经能吃固体食物的孩子。第一次尝试建议先给半只，观察有无过敏反应。</p>
+        </details>
+        <details>
+          <summary>配料里到底有哪些东西？</summary>
+          <p>面粉、牛奶或蔬果泥、酵母、少量食盐。没有泡打粉，没有香精色素，也没有防腐剂。蔬菜款用的是当天现蒸现打的果泥蔬菜泥。</p>
+        </details>
+        <details>
+          <summary>怎么加盟或者批量订购？</summary>
+          <p>在门店登记联系方式和所在区域即可，我们会在两个工作日内回电。目前优先开放社区店与早餐车两种形式，单店面积 15 平方米起。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h2>嫰嫰的小馒头</h2>
+        <p>社区手工蒸房，2016 年起坚持每日现蒸、小批量出锅。一口一个的软，来自面粉、牛奶、酵母和时间。</p>
+      </div>
+      <div>
+        <h2>页面导航</h2>
+        <ul>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#handmade">手作工序</a></li>
+          <li><a href="#flavors">今日口味</a></li>
+          <li><a href="#store">蒸笼时刻</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>到店信息</h2>
+        <ul>
+          <li>老街蒸房 · 06:00 — 19:30</li>
+          <li>文汇路蒸房 · 06:20 — 19:00</li>
+          <li>湖畔蒸房 · 06:40 — 20:00</li>
+          <li>冷冻装可电话预留，到店自取</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 嫰嫰的小馒头 · 产品以门店当日实际供应为准</span>
+      <button class="copy-btn" id="copyLink" type="button">复制本页链接</button>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navList = document.getElementById('navList');
+  navToggle.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navList.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+  document.addEventListener('click', function(e){
+    if(navList.classList.contains('open') && !navList.contains(e.target) && !navToggle.contains(e.target)){
+      navList.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 口味标签筛选 */
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var cards = document.querySelectorAll('#flavorGrid .flavor');
+  var counter = document.getElementById('flavorCount');
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      var f = btn.getAttribute('data-filter');
+      var shown = 0;
+      cards.forEach(function(card){
+        var tags = (card.getAttribute('data-tags') || '').split(' ');
+        var ok = (f === 'all') || tags.indexOf(f) > -1;
+        card.classList.toggle('is-hidden', !ok);
+        if(ok) shown++;
+      });
+      counter.textContent = '当前显示 ' + shown + ' 款口味';
+    });
+  });
+
+  /* 点赞状态切换 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    var num = btn.querySelector('.num');
+    var heart = btn.querySelector('.heart');
+    var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+    btn.addEventListener('click', function(){
+      var liked = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', liked ? 'false' : 'true');
+      heart.textContent = liked ? '♡' : '♥';
+      num.textContent = String(base + (liked ? 0 : 1));
+      if(!liked){
+        var label = btn.getAttribute('aria-label') || '这一款';
+        toast('已记录你的喜好：' + label.replace('为','').replace('点赞',''));
+      }
+    });
+  });
+
+  /* Toast 提示 */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2300);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ toast('链接已复制，发给家人一起挑口味吧'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(fallback);
+    } else {
+      fallback();
+    }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); } catch(e){}
+      document.body.removeChild(ta);
+      done();
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 600);
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
