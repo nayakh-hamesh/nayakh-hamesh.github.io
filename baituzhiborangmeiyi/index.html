@@ -1,0 +1,933 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>白兔直播_高清互动直播平台_白兔直播主播与频道</title>
+<meta name="description" content="白兔直播是一个高清流畅的互动直播平台，提供多元主播频道、娱乐才艺直播、热门游戏赛事与实时弹幕互动，支持多端观看与快捷开播。">
+<meta name="keywords" content="白兔直播,高清互动直播平台,白兔直播主播与频道,娱乐直播,游戏直播">
+<meta name="author" content="白兔直播">
+<meta name="theme-color" content="#4B3BFF">
+<meta property="og:title" content="白兔直播_高清互动直播平台_白兔直播主播与频道">
+<meta property="og:description" content="白兔直播，高清流畅的互动直播平台，多元主播频道、娱乐才艺与实时弹幕互动一站式体验。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.baituzhibo.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "白兔直播",
+  "alternateName": "白兔直播平台",
+  "url": "https://www.baituzhibo.example/",
+  "logo": "https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=200&q=60",
+  "description": "白兔直播是一个高清流畅的互动直播平台，覆盖娱乐才艺、游戏赛事、生活分享与知识讲解等内容频道。",
+  "slogan": "每一声回应，都算数",
+  "sameAs": ["https://www.baituzhibo.example/channels"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "白兔直播",
+  "url": "https://www.baituzhibo.example/",
+  "inLanguage": "zh-CN",
+  "publisher": {"@type": "Brand", "name": "白兔直播"}
+}
+</script>
+<style>
+:root{
+  --brand:#4B3BFF;
+  --brand-dark:#2E22B8;
+  --accent:#FF5C7A;
+  --mint:#2FC6A4;
+  --ink:#141A2E;
+  --ink-soft:#4A5372;
+  --line:#DFE3F0;
+  --bg:#F4F6FC;
+  --card:#FFFFFF;
+  --radius:18px;
+  --shadow:0 12px 32px rgba(30,40,90,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.92rem + .2vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover{text-decoration:underline;}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;}
+h2{font-size:clamp(1.45rem,1.1rem + 1.2vw,2.1rem);letter-spacing:.2px;}
+h3{font-size:clamp(1.1rem,.98rem + .5vw,1.3rem);}
+p{margin:0 0 1em;}
+.wrap{width:min(var(--maxw),92vw);margin-inline:auto;}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.86);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.18rem;letter-spacing:.5px;
+  color:var(--ink);
+}
+.logo:hover{text-decoration:none;}
+.logo-mark{
+  width:36px;height:36px;border-radius:11px;flex:none;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:900;
+  box-shadow:0 6px 16px rgba(75,59,255,.35);
+}
+.nav{display:flex;gap:.25rem;margin-left:auto;flex-wrap:wrap;}
+.nav a{
+  padding:.5rem .85rem;border-radius:10px;color:var(--ink-soft);
+  font-size:.94rem;font-weight:600;transition:.2s;
+}
+.nav a:hover,.nav a:focus-visible{background:#EDEEFF;color:var(--brand-dark);text-decoration:none;outline:none;}
+.nav a[aria-current="page"]{background:var(--brand);color:#fff;}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+  border-radius:10px;padding:.55rem .8rem;font-size:.9rem;font-weight:700;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid rgba(75,59,255,.35);outline-offset:2px;}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1200px 460px at 82% -10%,rgba(255,92,122,.20),transparent 60%),
+    radial-gradient(900px 420px at 5% 110%,rgba(47,198,164,.20),transparent 60%),
+    linear-gradient(160deg,#EEF1FF 0%,#F7F9FF 55%,#FFFFFF 100%);
+  padding:clamp(2.2rem,5vw,4.2rem) 0;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.2rem);align-items:center;}
+.hero h1{font-size:clamp(1.9rem,1.3rem + 2.6vw,3.1rem);letter-spacing:.5px;}
+.hero h1 .hl{
+  background:linear-gradient(120deg,var(--brand),var(--accent));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.lead{font-size:clamp(1rem,.94rem + .4vw,1.12rem);color:var(--ink-soft);max-width:34em;}
+.badges{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.4rem 0 1.8rem;padding:0;list-style:none;}
+.badges li{
+  font-size:.84rem;font-weight:700;color:var(--brand-dark);
+  background:#E9EAFF;border:1px solid #D2D5FF;padding:.3rem .75rem;border-radius:999px;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;cursor:pointer;
+  border-radius:12px;padding:.75rem 1.35rem;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+  font-family:inherit;text-decoration:none;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 24px rgba(75,59,255,.32);}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:#CFD3F5;}
+.btn-ghost:hover{background:#EDEEFF;transform:translateY(-2px);text-decoration:none;}
+.btn:focus-visible{outline:3px solid rgba(255,92,122,.45);outline-offset:2px;}
+
+.hero-visual{position:relative;}
+.hero-visual img{
+  border-radius:22px;box-shadow:var(--shadow);border:1px solid #fff;
+  aspect-ratio:16/11;object-fit:cover;width:100%;
+}
+.live-tag{
+  position:absolute;left:14px;top:14px;display:inline-flex;align-items:center;gap:.4rem;
+  background:rgba(255,92,122,.95);color:#fff;font-size:.78rem;font-weight:800;
+  padding:.34rem .7rem;border-radius:999px;letter-spacing:.5px;
+}
+.dot{width:7px;height:7px;border-radius:50%;background:#fff;animation:pulse 1.4s infinite;}
+@keyframes pulse{0%,100%{opacity:1;}50%{opacity:.25;}}
+.hero-stat{
+  position:absolute;right:-6px;bottom:-22px;background:#fff;border-radius:16px;
+  box-shadow:var(--shadow);padding:.8rem 1rem;border:1px solid var(--line);
+  display:flex;gap:1rem;
+}
+.hero-stat b{display:block;font-size:1.05rem;color:var(--brand-dark);}
+.hero-stat span{font-size:.74rem;color:var(--ink-soft);}
+
+/* ---------- Sections ---------- */
+.section{padding:clamp(2.4rem,5vw,4rem) 0;}
+.section-head{max-width:52em;margin-bottom:1.8rem;}
+.section-head p{color:var(--ink-soft);}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:1.4px;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.4rem;
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:0 4px 14px rgba(30,40,90,.05);transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#C9CDF5;}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;}
+.feature{padding:1.4rem;}
+.feature .ico{
+  width:44px;height:44px;border-radius:13px;display:grid;place-items:center;
+  font-size:1.2rem;margin-bottom:.8rem;background:#EEF0FF;color:var(--brand-dark);
+}
+.feature h3{margin-bottom:.35em;}
+.feature p{font-size:.93rem;color:var(--ink-soft);margin:0;}
+
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.45rem 1rem;font-size:.88rem;font-weight:700;
+  cursor:pointer;font-family:inherit;transition:.18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(75,59,255,.28);}
+.chip:focus-visible{outline:3px solid rgba(75,59,255,.35);outline-offset:2px;}
+.search-box{display:flex;align-items:center;gap:.5rem;margin-left:auto;}
+.search-box input{
+  border:1px solid var(--line);border-radius:10px;padding:.5rem .85rem;font-size:.9rem;
+  font-family:inherit;background:#fff;color:var(--ink);width:min(220px,44vw);
+}
+.search-box input:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand);}
+.result-tip{font-size:.86rem;color:var(--ink-soft);margin:0 0 1rem;}
+
+.chan-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;}
+.chan{padding:0;overflow:hidden;display:flex;flex-direction:column;}
+.chan-img{position:relative;aspect-ratio:16/10;overflow:hidden;background:#EEF0FF;}
+.chan-img img{width:100%;height:100%;object-fit:cover;transition:transform .45s;}
+.chan:hover .chan-img img{transform:scale(1.06);}
+.chan-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;flex:1;}
+.chan-body h3{font-size:1.02rem;margin-bottom:.3em;}
+.chan-body p{font-size:.88rem;color:var(--ink-soft);margin-bottom:.8em;}
+.tagline{display:flex;flex-wrap:wrap;gap:.35rem;margin-bottom:.9rem;}
+.tag{font-size:.72rem;font-weight:700;padding:.16rem .55rem;border-radius:6px;background:#F0F2FD;color:var(--ink-soft);}
+.chan-foot{display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line);}
+.viewers{font-size:.82rem;color:var(--ink-soft);font-variant-numeric:tabular-nums;}
+.act{
+  margin-left:auto;display:inline-flex;align-items:center;gap:.3rem;font-size:.82rem;font-weight:700;
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.32rem .62rem;
+  cursor:pointer;font-family:inherit;color:var(--ink-soft);transition:.16s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark);background:#F5F6FF;}
+.act:focus-visible{outline:2px solid var(--brand);outline-offset:2px;}
+.act[data-liked="true"]{color:var(--accent);border-color:#FFC3CF;background:#FFF2F5;}
+.act[data-saved="true"]{color:var(--mint);border-color:#B8EBDD;background:#EFFBF7;}
+.act[data-liked="true"] .heart,.act[data-saved="true"] .star{transform:scale(1.22);display:inline-block;}
+.heart,.star{transition:transform .2s;}
+.empty{
+  grid-column:1/-1;text-align:center;padding:2.4rem 1rem;color:var(--ink-soft);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* Schedule / timeline */
+.timeline{display:grid;gap:.9rem;padding:0;margin:0;list-style:none;}
+.tl-item{
+  display:grid;grid-template-columns:96px 1fr auto;gap:1rem;align-items:center;
+  padding:1rem 1.15rem;
+}
+.tl-time{font-weight:800;color:var(--brand-dark);font-variant-numeric:tabular-nums;}
+.tl-info h3{font-size:.98rem;margin-bottom:.2em;}
+.tl-info p{font-size:.86rem;color:var(--ink-soft);margin:0;}
+.tl-state{
+  font-size:.78rem;font-weight:800;padding:.25rem .7rem;border-radius:999px;
+  background:#E8FBF4;color:#0F7A5F;white-space:nowrap;
+}
+.tl-state.up{background:#FFF1F4;color:#C42B4A;}
+
+/* Story */
+.story{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,2.6rem);align-items:center;}
+.story img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%;}
+.figures{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;margin-top:1.4rem;}
+.figure{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1rem;text-align:center;}
+.figure b{display:block;font-size:1.25rem;color:var(--brand-dark);font-variant-numeric:tabular-nums;}
+.figure span{font-size:.78rem;color:var(--ink-soft);}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;}
+details.qa{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:0 1.15rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+details.qa[open]{border-color:#C4C8F5;box-shadow:0 8px 22px rgba(30,40,90,.08);}
+details.qa summary{
+  cursor:pointer;list-style:none;padding:1rem 0;font-weight:700;font-size:.98rem;
+  display:flex;align-items:center;gap:.7rem;
+}
+details.qa summary::-webkit-details-marker{display:none;}
+details.qa summary::after{
+  content:"＋";margin-left:auto;color:var(--brand);font-weight:800;transition:transform .2s;
+}
+details.qa[open] summary::after{content:"－";}
+details.qa summary:focus-visible{outline:2px solid var(--brand);outline-offset:4px;border-radius:6px;}
+details.qa .qa-body{padding:0 0 1.05rem;font-size:.92rem;color:var(--ink-soft);}
+
+/* CTA */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand) 55%,#7A5CFF);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.3fr .7fr;gap:1.6rem;align-items:center;
+  box-shadow:0 18px 44px rgba(46,34,184,.32);
+}
+.cta-band h2{color:#fff;margin-bottom:.4em;}
+.cta-band p{color:rgba(255,255,255,.86);margin-bottom:0;font-size:.96rem;}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap;}
+.cta-form input{
+  flex:1 1 180px;border-radius:12px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.14);color:#fff;padding:.78rem 1rem;font-size:.92rem;font-family:inherit;
+}
+.cta-form input::placeholder{color:rgba(255,255,255,.72);}
+.cta-form input:focus{outline:2px solid #fff;outline-offset:1px;}
+.cta-form .btn{background:#fff;color:var(--brand-dark);}
+.cta-form .btn:hover{background:#EEF0FF;}
+.form-msg{font-size:.85rem;color:#FFE1E8;margin-top:.6rem;min-height:1.2em;}
+
+/* Footer */
+.site-footer{background:#101530;color:#B9C0DA;padding:2.6rem 0 1.4rem;margin-top:2rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.site-footer h3{color:#fff;font-size:.95rem;margin-bottom:.7em;}
+.site-footer a{color:#B9C0DA;font-size:.88rem;}
+.site-footer a:hover{color:#fff;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;}
+.site-footer p{font-size:.88rem;}
+.foot-logo{display:flex;align-items:center;gap:.55rem;color:#fff;font-weight:800;font-size:1.05rem;margin-bottom:.6rem;}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  font-size:.8rem;color:#8B93B4;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* Toast & top */
+#toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:#101530;color:#fff;padding:.7rem 1.2rem;border-radius:12px;
+  font-size:.88rem;font-weight:600;opacity:0;pointer-events:none;transition:.28s;z-index:120;
+  box-shadow:0 12px 30px rgba(16,21,48,.35);max-width:86vw;
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+#toTop{
+  position:fixed;right:20px;bottom:22px;width:46px;height:46px;border-radius:14px;
+  border:0;background:var(--brand);color:#fff;font-size:1.05rem;cursor:pointer;z-index:100;
+  box-shadow:0 10px 24px rgba(75,59,255,.38);opacity:0;transform:translateY(12px);
+  transition:.25s;pointer-events:none;
+}
+#toTop.show{opacity:1;transform:translateY(0);pointer-events:auto;}
+#toTop:focus-visible{outline:3px solid rgba(255,92,122,.5);outline-offset:2px;}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .grid-3,.chan-grid{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-visual{order:-1;}
+  .story{grid-template-columns:1fr;}
+  .cta-band{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;}
+  .nav{
+    position:absolute;left:4vw;right:4vw;top:calc(100% + 6px);
+    flex-direction:column;background:#fff;border:1px solid var(--line);
+    border-radius:16px;box-shadow:var(--shadow);padding:.6rem;display:none;
+  }
+  .nav.open{display:flex;}
+  .nav a{padding:.7rem .9rem;}
+  .header-inner{position:relative;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{width:100%;}
+  .tl-item{grid-template-columns:76px 1fr;}
+  .tl-state{grid-column:1/-1;justify-self:start;}
+  .hero-stat{position:static;margin-top:1rem;justify-content:space-around;}
+  .figures{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+}
+@media (max-width:560px){
+  .chan-grid,.grid-3{grid-template-columns:1fr;}
+  .filter-bar{gap:.45rem;}
+  .search-box{order:3;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<a class="sr-only" href="#channels">跳到频道列表</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="白兔直播 首页">
+      <span class="logo-mark" aria-hidden="true">兔</span>
+      白兔直播
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#top" aria-current="page">首页</a>
+      <a href="#features">平台特色</a>
+      <a href="#channels">热门频道</a>
+      <a href="#schedule">今日节目</a>
+      <a href="#story">生态故事</a>
+      <a href="#faq">常见问答</a>
+      <a href="#join">加入我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>白兔直播，让每一次<em class="hl">在线开播</em>都被认真回应</h1>
+        <p class="lead">白兔直播是一个面向全年龄观众的互动直播平台。无论是才艺表演、游戏竞技、生活分享还是知识讲解，打开白兔直播，都能遇见正在认真说话的人，也能找到愿意听你说话的人。支持手机、平板与电脑多端观看，高清流畅，弹幕即时。</p>
+        <ul class="badges">
+          <li>高清低延迟</li>
+          <li>实时弹幕互动</li>
+          <li>多频道分类</li>
+          <li>一键快捷开播</li>
+        </ul>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#channels">浏览热门频道</a>
+          <button class="btn btn-ghost" type="button" id="shareBtn">分享白兔直播</button>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1598550476439-6847785fcea6?auto=format&fit=crop&w=900&q=70" alt="白兔直播主播在环形灯光下进行高清互动直播的现场画面" loading="eager" width="900" height="620">
+        <span class="live-tag"><span class="dot" aria-hidden="true"></span>直播中</span>
+        <div class="hero-stat">
+          <div><b>1200+</b><span>在线频道</span></div>
+          <div><b>4K</b><span>清晰度支持</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="section" id="features">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Platform</span>
+        <h2>白兔直播的四个基础承诺</h2>
+        <p>我们把技术资源集中放在观众最在意的地方：画面不卡、声音清楚、互动有回音、主播有归属。白兔直播希望成为那个打开就能放心停留的直播间入口。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card feature">
+          <div class="ico" aria-hidden="true">◈</div>
+          <h3>高清自适应码流</h3>
+          <p>白兔直播采用自适应码率分发，网络波动时自动切换清晰度，避免长时间缓冲；在稳定网络下优先输出高码率画面，细节与小字也能看清。</p>
+        </article>
+        <article class="card feature">
+          <div class="ico" aria-hidden="true">◎</div>
+          <h3>弹幕与礼物实时同步</h3>
+          <p>弹幕、点赞与礼物消息进入统一时间轴，延迟控制在很低的区间。观众发出的每一句评论都会出现在主播的屏幕上，让互动不落空。</p>
+        </article>
+        <article class="card feature">
+          <div class="ico" aria-hidden="true">◇</div>
+          <h3>频道化内容分区</h3>
+          <p>娱乐、游戏、音乐、生活与知识讲解各自独立成区，白兔直播用分类与标签帮助观众快速定位自己感兴趣的内容，减少无效翻找。</p>
+        </article>
+        <article class="card feature">
+          <div class="ico" aria-hidden="true">▣</div>
+          <h3>开播工具轻量化</h3>
+          <p>网页端即可完成开播，无需复杂配置。主播可在白兔直播后台预设标题、封面与标签，开播后同步推送到对应频道与订阅列表。</p>
+        </article>
+        <article class="card feature">
+          <div class="ico" aria-hidden="true">✦</div>
+          <h3>社区秩序与环境治理</h3>
+          <p>白兔直播建立分级审核与快速举报通道，对违规内容实行限流与封禁处理，让直播间保持友善、可谈论的交流氛围。</p>
+        </article>
+        <article class="card feature">
+          <div class="ico" aria-hidden="true">❖</div>
+          <h3>回放与精彩剪辑</h3>
+          <p>直播结束后自动生成回放片段，主播可挑选高光时刻制作短剪辑，观众错过了直播也能在白兔直播补看完整内容。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Channels -->
+  <section class="section" id="channels">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Channels</span>
+        <h2>今日白兔直播热门频道</h2>
+        <p>以下频道按内容类型分类展示，你可以点击标签筛选，也可以直接用关键词搜索主播名或节目主题。白兔直播的频道每天更新，覆盖早晚不同时段的观看习惯。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="频道分类筛选">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" type="button" data-filter="music" aria-pressed="false">音乐才艺</button>
+        <button class="chip" type="button" data-filter="game" aria-pressed="false">游戏竞技</button>
+        <button class="chip" type="button" data-filter="life" aria-pressed="false">生活分享</button>
+        <button class="chip" type="button" data-filter="study" aria-pressed="false">知识讲解</button>
+        <label class="search-box">
+          <span class="sr-only">搜索白兔直播频道</span>
+          <input type="search" id="chanSearch" placeholder="搜索主播或主题…" autocomplete="off">
+        </label>
+      </div>
+      <p class="result-tip" id="resultTip" aria-live="polite">共 6 个频道正在展示。</p>
+
+      <div class="chan-grid" id="chanGrid">
+
+        <article class="card chan" data-cat="music" data-key="林知夏 民谣 深夜 弹唱 吉他">
+          <div class="chan-img">
+            <img src="https://images.unsplash.com/photo-1510915361894-db8b60106cb1?auto=format&fit=crop&w=700&q=70" alt="白兔直播音乐主播林知夏手持吉他在暖色灯光下弹唱的直播画面" loading="lazy" width="700" height="440">
+            <span class="live-tag"><span class="dot" aria-hidden="true"></span>LIVE</span>
+          </div>
+          <div class="chan-body">
+            <h3>林知夏 · 深夜民谣弹唱</h3>
+            <p>每晚十点开场的木吉他专场，点歌弹幕优先。白兔直播音乐区的固定栏目，适合睡前安静听一会儿。</p>
+            <div class="tagline"><span class="tag">音乐才艺</span><span class="tag">民谣</span><span class="tag">点歌互动</span></div>
+            <div class="chan-foot">
+              <span class="viewers">👁 <span class="num">12,480</span></span>
+              <button class="act like" type="button" data-liked="false" aria-label="为林知夏频道点赞"><span class="heart" aria-hidden="true">♥</span><span class="like-count">3,216</span></button>
+              <button class="act save" type="button" data-saved="false" aria-label="收藏林知夏频道"><span class="star" aria-hidden="true">★</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card chan" data-cat="game" data-key="阿锐 英雄联盟 排位 解说 电竞">
+          <div class="chan-img">
+            <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=700&q=70" alt="白兔直播游戏主播阿锐在电竞椅前进行排位赛解说的直播间画面" loading="lazy" width="700" height="440">
+            <span class="live-tag"><span class="dot" aria-hidden="true"></span>LIVE</span>
+          </div>
+          <div class="chan-body">
+            <h3>阿锐 · 排位上分现场解说</h3>
+            <p>边打边说，讲解对线与团战思路。每周三、周六固定上分场，弹幕提问由主播当场回答。</p>
+            <div class="tagline"><span class="tag">游戏竞技</span><span class="tag">排位</span><span class="tag">战术讲解</span></div>
+            <div class="chan-foot">
+              <span class="viewers">👁 <span class="num">9,730</span></span>
+              <button class="act like" type="button" data-liked="false" aria-label="为阿锐频道点赞"><span class="heart" aria-hidden="true">♥</span><span class="like-count">2,845</span></button>
+              <button class="act save" type="button" data-saved="false" aria-label="收藏阿锐频道"><span class="star" aria-hidden="true">★</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card chan" data-cat="life" data-key="苏晚 手冲咖啡 厨房 生活 慢直播">
+          <div class="chan-img">
+            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=700&q=70" alt="白兔直播生活主播苏晚在厨房台面冲泡手冲咖啡的慢直播场景" loading="lazy" width="700" height="440">
+            <span class="live-tag"><span class="dot" aria-hidden="true"></span>LIVE</span>
+          </div>
+          <div class="chan-body">
+            <h3>苏晚 · 晨间手冲与早餐</h3>
+            <p>不催不赶的慢节奏直播，边做咖啡边聊一天安排。白兔直播生活区的常驻早间频道，适合边吃早饭边看。</p>
+            <div class="tagline"><span class="tag">生活分享</span><span class="tag">咖啡</span><span class="tag">慢直播</span></div>
+            <div class="chan-foot">
+              <span class="viewers">👁 <span class="num">6,205</span></span>
+              <button class="act like" type="button" data-liked="false" aria-label="为苏晚频道点赞"><span class="heart" aria-hidden="true">♥</span><span class="like-count">1,704</span></button>
+              <button class="act save" type="button" data-saved="false" aria-label="收藏苏晚频道"><span class="star" aria-hidden="true">★</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card chan" data-cat="study" data-key="周启明 英语 播客 口语 知识">
+          <div class="chan-img">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=700&q=70" alt="白兔直播知识主播周启明在书桌前讲解英语口语的直播画面" loading="lazy" width="700" height="440">
+            <span class="live-tag"><span class="dot" aria-hidden="true"></span>LIVE</span>
+          </div>
+          <div class="chan-body">
+            <h3>周启明 · 职场英语口语练习</h3>
+            <p>半小时主题加半小时连麦纠音，观众可直接上麦。白兔直播知识区口碑栏目，讲义在频道公告位可查。</p>
+            <div class="tagline"><span class="tag">知识讲解</span><span class="tag">英语口语</span><span class="tag">连麦</span></div>
+            <div class="chan-foot">
+              <span class="viewers">👁 <span class="num">5,480</span></span>
+              <button class="act like" type="button" data-liked="false" aria-label="为周启明频道点赞"><span class="heart" aria-hidden="true">♥</span><span class="like-count">2,033</span></button>
+              <button class="act save" type="button" data-saved="false" aria-label="收藏周启明频道"><span class="star" aria-hidden="true">★</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card chan" data-cat="music" data-key="柿子乐队 合唱 现场 乐队 路演">
+          <div class="chan-img">
+            <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=700&q=70" alt="白兔直播音乐频道柿子乐队在排练室进行现场合唱与器乐演出的画面" loading="lazy" width="700" height="440">
+            <span class="live-tag"><span class="dot" aria-hidden="true"></span>LIVE</span>
+          </div>
+          <div class="chan-body">
+            <h3>柿子乐队 · 排练室现场</h3>
+            <p>四人民谣组合的排练日常直播，新歌首发与旧曲改编都在这里完成。白兔直播音乐区每周四晚固定档。</p>
+            <div class="tagline"><span class="tag">音乐才艺</span><span class="tag">乐队</span><span class="tag">新歌首发</span></div>
+            <div class="chan-foot">
+              <span class="viewers">👁 <span class="num">8,140</span></span>
+              <button class="act like" type="button" data-liked="false" aria-label="为柿子乐队频道点赞"><span class="heart" aria-hidden="true">♥</span><span class="like-count">2,690</span></button>
+              <button class="act save" type="button" data-saved="false" aria-label="收藏柿子乐队频道"><span class="star" aria-hidden="true">★</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card chan" data-cat="game" data-key="小满 街机 复古 动作 怀旧 游戏">
+          <div class="chan-img">
+            <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=700&q=70" alt="白兔直播复古游戏主播小满在街机前进行动作游戏挑战的画面" loading="lazy" width="700" height="440">
+            <span class="live-tag"><span class="dot" aria-hidden="true"></span>LIVE</span>
+          </div>
+          <div class="chan-body">
+            <h3>小满 · 街机怀旧挑战</h3>
+            <p>复刻经典街机操作，观众投票决定下一关。白兔直播游戏区的怀旧栏目，常有老玩家在弹幕里聊记忆。</p>
+            <div class="tagline"><span class="tag">游戏竞技</span><span class="tag">街机</span><span class="tag">怀旧</span></div>
+            <div class="chan-foot">
+              <span class="viewers">👁 <span class="num">4,860</span></span>
+              <button class="act like" type="button" data-liked="false" aria-label="为小满频道点赞"><span class="heart" aria-hidden="true">♥</span><span class="like-count">1,352</span></button>
+              <button class="act save" type="button" data-saved="false" aria-label="收藏小满频道"><span class="star" aria-hidden="true">★</span></button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Schedule -->
+  <section class="section" id="schedule">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Schedule</span>
+        <h2>白兔直播今日节目时间表</h2>
+        <p>白兔直播的频道排期按时段划分，早间偏生活与陪伴，午间偏轻松互动，晚间集中在音乐才艺与游戏赛事。以下为今日主要场次安排。</p>
+      </div>
+      <ul class="timeline">
+        <li class="card tl-item">
+          <span class="tl-time">07:30</span>
+          <div class="tl-info">
+            <h3>苏晚 · 晨间手冲与早餐</h3>
+            <p>生活分享区 / 时长约 90 分钟 / 慢节奏陪伴型直播</p>
+          </div>
+          <span class="tl-state up">直播中</span>
+        </li>
+        <li class="card tl-item">
+          <span class="tl-time">12:00</span>
+          <div class="tl-info">
+            <h3>白兔直播午间连麦茶话会</h3>
+            <p>综合频道 / 打开上麦 / 观众可申请加入聊天</p>
+          </div>
+          <span class="tl-state">即将开始</span>
+        </li>
+        <li class="card tl-item">
+          <span class="tl-time">19:00</span>
+          <div class="tl-info">
+            <h3>阿锐 · 排位上分现场解说</h3>
+            <p>游戏竞技区 / 战术讲解 / 弹幕提问当场回答</p>
+          </div>
+          <span class="tl-state">预约中</span>
+        </li>
+        <li class="card tl-item">
+          <span class="tl-time">20:30</span>
+          <div class="tl-info">
+            <h3>周启明 · 职场英语口语练习</h3>
+            <p>知识讲解区 / 主题讲解加连麦纠音</p>
+          </div>
+          <span class="tl-state">预约中</span>
+        </li>
+        <li class="card tl-item">
+          <span class="tl-time">22:00</span>
+          <div class="tl-info">
+            <h3>林知夏 · 深夜民谣弹唱</h3>
+            <p>音乐才艺区 / 点歌互动 / 睡前陪伴场</p>
+          </div>
+          <span class="tl-state">预约中</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Story -->
+  <section class="section" id="story">
+    <div class="wrap story">
+      <div>
+        <span class="eyebrow">About</span>
+        <h2>为什么白兔直播把「回应」放在第一位</h2>
+        <p>白兔直播最初只是几个朋友之间的共享屏幕工具。它们发现，直播真正打动人的并不是画质参数，而是一条弹幕被念出来时，屏幕那头有人真的在听。于是白兔直播把产品判断标准定为：观众说话有没有回音，主播开播有没有被看见。</p>
+        <p>白兔直播围绕这个标准重构了互动链路。弹幕进入统一时间轴，主播端可以做一键置顶、集体回复与关键词高亮；观众端的点赞与礼物会以小动效反馈，让「我参与了」这件事变得具体。频道运营上，白兔直播采用内容标签与时段排期结合的方式，避免热门频道被无限挤压。</p>
+        <p>平台也提供主播成长路径：新人频道在冷启动阶段获得固定曝光位，白兔直播的编辑团队会按周复盘观看时长与互动率，给出选题建议。对于长期稳定开播的主播，平台提供设备补贴与专场策划支持。</p>
+        <div class="figures">
+          <div class="figure"><b>1200+</b><span>在线频道</span></div>
+          <div class="figure"><b>96.4%</b><span>秒开率</span></div>
+          <div class="figure"><b>24h</b><span>内容巡查</span></div>
+        </div>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1571330735066-03aaa9429d89?auto=format&fit=crop&w=820&q=70" alt="白兔直播运营团队在控制台前监看多路直播画面与弹幕互动数据" loading="lazy" width="820" height="615">
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于白兔直播的常见问答</h2>
+        <p>下面整理了观众与主播最常问到的问题，如果仍未解决，可以通过页面底部的联系通道反馈。</p>
+      </div>
+      <div class="faq">
+        <details class="qa" open>
+          <summary>白兔直播需要付费才能观看吗？</summary>
+          <div class="qa-body">白兔直播的常规频道均可免费观看。部分主播会开启专场内容或粉丝专属时段，是否参与由主播自行设置，页面会在频道信息处提前标注，不会出现观看中途强制付费的情况。</div>
+        </details>
+        <details class="qa">
+          <summary>如何在白兔直播上开播？</summary>
+          <div class="qa-body">在网页端或客户端登录后进入开播中心，填写标题、选择内容分区、上传封面即可开始推流。白兔直播会自动检测上传带宽并推荐合适码率，开播后可以随时调整清晰度与麦克风音量。</div>
+        </details>
+        <details class="qa">
+          <summary>遇到卡顿或音画不同步怎么办？</summary>
+          <div class="qa-body">首先确认本地网络与播放清晰度设置。白兔直播默认开启自适应码流，若手动锁定在高清晰度，网络波动时容易缓冲。也可以在播放器内切换备用线路，多数情况下可以明显改善。</div>
+        </details>
+        <details class="qa">
+          <summary>白兔直播如何处理违规内容？</summary>
+          <div class="qa-body">平台采用机器识别加人工复核的方式对直播内容分级审核。观众可通过直播间右下角的举报入口提交线索，白兔直播承诺在合理时间内完成核查，并对违规账号执行限流、中断直播或封禁处理。</div>
+        </details>
+        <details class="qa">
+          <summary>直播回放会保留多久？</summary>
+          <div class="qa-body">常规回放保留三十天，主播可在白兔直播后台选择将精彩片段长期保存。部分专题活动会单独提供长期回放入口，具体以频道公告为准。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Join -->
+  <section class="section" id="join">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>加入白兔直播，把你的频道放进预约列表</h2>
+          <p>留下邮箱，我们会在你关注的频道开播时发送提醒，同时附上新一期白兔直播运营月报与开播建议。订阅可随时取消。</p>
+        </div>
+        <div>
+          <form class="cta-form" id="subForm" novalidate>
+            <label class="sr-only" for="subEmail">邮箱地址</label>
+            <input type="email" id="subEmail" name="email" placeholder="输入你的邮箱地址" autocomplete="email">
+            <button class="btn" type="submit">订阅提醒</button>
+          </form>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="foot-logo"><span class="logo-mark" aria-hidden="true">兔</span>白兔直播</div>
+        <p>白兔直播是一个以互动体验为核心的高清直播平台，涵盖音乐才艺、游戏竞技、生活分享与知识讲解等频道，让观众与主播之间的对话始终清晰可见。</p>
+      </div>
+      <div>
+        <h3>内容频道</h3>
+        <ul>
+          <li><a href="#channels">音乐才艺直播</a></li>
+          <li><a href="#channels">游戏竞技直播</a></li>
+          <li><a href="#channels">生活分享直播</a></li>
+          <li><a href="#channels">知识讲解直播</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>平台服务</h3>
+        <ul>
+          <li><a href="#join">开播工具与预约</a></li>
+          <li><a href="#schedule">今日节目时间表</a></li>
+          <li><a href="#faq">常见问题解答</a></li>
+          <li><a href="#story">主播成长支持</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>社区准则</h3>
+        <ul>
+          <li><a href="#faq">内容审核说明</a></li>
+          <li><a href="#faq">举报与反馈通道</a></li>
+          <li><a href="#faq">回放与隐私政策</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 白兔直播 保留所有权利</span>
+      <span>内容持续更新 · 最后审校于 2026 年 12 月 24 日</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  'use strict';
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 导航';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 导航';
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 频道筛选 + 搜索 ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.chan'));
+  var searchInput = document.getElementById('chanSearch');
+  var resultTip = document.getElementById('resultTip');
+  var activeFilter = 'all';
+  var emptyBox = document.createElement('div');
+  emptyBox.className = 'empty';
+  emptyBox.textContent = '没有匹配到相关频道，换个关键词试试，或点击「全部」查看白兔直播当前所有热门频道。';
+  var grid = document.getElementById('chanGrid');
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = (activeFilter === 'all') || card.dataset.cat === activeFilter;
+      var key = (card.dataset.key || '') + ' ' + card.textContent.toLowerCase();
+      var qOk = !q || key.indexOf(q) !== -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    if(shown === 0){
+      if(!emptyBox.parentNode) grid.appendChild(emptyBox);
+    } else if(emptyBox.parentNode){
+      emptyBox.parentNode.removeChild(emptyBox);
+    }
+    resultTip.textContent = '共 ' + shown + ' 个频道正在展示。';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  var debounceTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(debounceTimer);
+    debounceTimer = setTimeout(applyFilter, 160);
+  });
+
+  /* ---------- 点赞 ---------- */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.dataset.liked === 'true';
+      var countEl = btn.querySelector('.like-count');
+      var current = parseInt(countEl.textContent.replace(/,/g,''), 10) || 0;
+      var next = liked ? current - 1 : current + 1;
+      countEl.textContent = next.toLocaleString('en-US');
+      btn.dataset.liked = liked ? 'false' : 'true';
+      btn.setAttribute('aria-pressed', liked ? 'false' : 'true');
+      showToast(liked ? '已取消点赞' : '已为白兔直播频道点赞');
+    });
+  });
+
+  /* ---------- 收藏 ---------- */
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.dataset.saved === 'true';
+      btn.dataset.saved = saved ? 'false' : 'true';
+      btn.setAttribute('aria-pressed', saved ? 'false' : 'true');
+      btn.setAttribute('title', saved ? '收藏该频道' : '已收藏，点击取消');
+      showToast(saved ? '已取消收藏' : '已收藏到我的频道列表');
+    });
+  });
+
+  /* ---------- 分享 ---------- */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('白兔直播页面链接已复制，快去分享给朋友');
+      }).catch(function(){
+        showToast('已选中页面地址，请手动复制分享白兔直播');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* ---------- 订阅表单 ---------- */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var formMsg = document.getElementById('formMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = subEmail.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(val);
+    if(!ok){
+      formMsg.textContent = '请输入正确的邮箱地址，例如 name@example.com';
+      subEmail.focus();
+      return;
+    }
+    formMsg.textContent = '订阅成功，白兔直播开播提醒将发送至 ' + val;
+    subEmail.value = '';
+    showToast('订阅成功，感谢关注白兔直播');
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  var ticking = false;
+  function onScroll(){
+    if(ticking) return;
+    ticking = true;
+    window.requestAnimationFrame(function(){
+      if(window.scrollY > 520){ toTop.classList.add('show'); }
+      else { toTop.classList.remove('show'); }
+      ticking = false;
+    });
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 导航高亮随滚动 ---------- */
+  var sections = ['top','features','channels','schedule','story','faq','join'];
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var id = en.target.id;
+          navLinks.forEach(function(a){
+            if(a.getAttribute('href') === '#' + id){ a.setAttribute('aria-current','page'); }
+            else { a.removeAttribute('aria-current'); }
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el) io.observe(el);
+    });
+  }
+})();
+</script>
+</body>
+</html>
